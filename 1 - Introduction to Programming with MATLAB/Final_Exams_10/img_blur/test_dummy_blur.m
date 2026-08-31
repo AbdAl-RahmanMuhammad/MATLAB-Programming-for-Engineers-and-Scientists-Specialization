@@ -1,0 +1,2 @@
+output = dummy_blur()
+
